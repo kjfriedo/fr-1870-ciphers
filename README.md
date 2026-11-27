@@ -2,7 +2,7 @@
 
 Working notes on the codes and ciphers of the Franco-Prussian War (1870–71) and their cryptanalysis by both sides.
 
-Maintainer: Jozef Krajčovič (blog: *katkryptolog*). Last updated: 27 November 2026 (evening).
+Maintainer: Jozef Krajčovič (blog: *katkryptolog*). Last updated: 27 November 2026 (late evening).
 
 ## Status of results
 
@@ -12,8 +12,8 @@ Evidence labels: **[P]** primary source, **[S]** secondary literature, **[H]** h
 
 #### INS (chiffre des inspecteurs) and the August 1870 army code
 - Alphabetical book code; a 4-digit group = page (00–99) × line (01–30), about 3,000 entries. Words, syllables and single letters are mixed, so names are spelled in pieces.
-- **[P/H] The army telegrams of August 1870 use the same book with the page key shifted by +6** (army code = INS code + 600, mod 10000). The source is AN 400AP/68, dossier 3: Bazaine, Mac-Mahon, Failly, and the Emperor to Mac-Mahon. Only the hand-written pagination differs, which is the method Kerckhoffs (1883) describes for the *dictionnaire chiffré*.
-- **Documented ciphertext / open-text pairs** (army key, +600):
+- **[P/H] The army telegrams of August 1870 use the same book with the page key shifted by +6.** The alphabetical part has 99 pages (01–99) and the army key rotates them by +6 *modulo 99*: INS pages 01–93 → army 07–99 (group + 0600), INS pages 94–99 (t–z) → army 01–06 (group + 0700). Page 00 (endings and signs) is not rotated. The source is AN 400AP/68, dossier 3: Bazaine, Mac-Mahon, Failly, and the Emperor to Mac-Mahon. Only the hand-written pagination differs, which is the method Kerckhoffs (1883) describes for the *dictionnaire chiffré*.
+- **Documented ciphertext / open-text pairs** (army key):
 
   | Telegram | Open text published in |
   |---|---|
@@ -26,10 +26,10 @@ Evidence labels: **[P]** primary source, **[S]** secondary literature, **[H]** h
   Example (Failly, 7 Aug): Phalsbourg = ph-al-s-bourg, Lützelbourg = lü-ze-l-bourg, "3,000" = trois mille, "30" = trente.
 - Comparisons:
   - With A. Pillon's corrected INS transcription: of 124 reconstructed army entries, 50 have a counterpart; 46 are consistent, 2 correct my readings, 2 are open.
-  - With D. Bourdeau's public anchors (`anchors_inspecteurs.json`, 241 values) + 600: 186 of 450 army groups receive a value directly.
+  - With D. Bourdeau's public anchors (`anchors_inspecteurs.json`, 241 values) and the mod-99 key: 191 of 450 army groups receive a value directly; 18 exact matches with independently read army values (trois 0128 = INS 9428, une 0226 = 9526, vous 0604 = 9904, y 0615 = 9915, besides the earlier 14). Script: `code/army_code_aug1870.py`.
 - Points for the 2 Nov 1870 telegram:
   - **pour = 7111** in INS (army 7711, about ten times in open-text context). Earlier notes treated 7111 as a possible slip for 7119.
-  - **Open:** INS 9901 = VOTRE gives army 0501 = votre, whereas the army telegrams suggest 0501 is the last element of *Lunéville* (5808 6501 0501). One of the two readings is wrong.
+  - **Resolved (mod-99 key):** army 0501 = *-ville* (Luné-ville) = INS 9801, just before Bourdeau's *vin* 9802. Bourdeau's 9901 = VOTRE stands; in the army code *votre* would be 0601. The only remaining conflict on pages 01–06 is "trente" 0219 (Failly), possibly a clerk's slip for 0119.
 - [P/S] The German high command did not know the content of these enciphered passages in August 1870. Moltke's own history shows the error about the French right wing at St-Privat on 18 Aug, and that MacMahon's march became known through the press and a London telegram, 24–25 Aug.
 
 #### Other prefectural codes
@@ -54,12 +54,24 @@ Evidence labels: **[P]** primary source, **[S]** secondary literature, **[H]** h
 - Interception of the Seine cable (Max Hering): under investigation.
 
 ## Open items
-- 0501 / 9901 (VOTRE vs. *-ville*).
 - Final groups "7708 5825 9511 D" of the 2 Nov telegram.
 - Open texts for the Emperor → Mac-Mahon telegram (~2 Aug) and the Mac-Mahon → major général telegram (~8 Aug), 400AP/68.
-- The army edition of the *dictionnaire chiffré* itself. Candidate: "Code chiffré série 69" (Ministère de la guerre, n.d., 109 pp.), Bibliothèques numériques de la Défense; not yet consulted.
+- The army edition of the *dictionnaire chiffré* itself. Candidate: "Code chiffré série 69" (Ministère de la guerre, n.d., 109 pp.), Bibliothèques numériques de la Défense; an inquiry has been sent to the SHD library (Vincennes).
+- [S] Pre-war background: É. Costa de Serda, *Essai d'un règlement sur le service télégraphique en campagne* (Paris 1866), note 10 (Gallica bpt6k11568969), proposes an alphabetical army "Dictionnaire" whose numbers are simply shifted "d'un ou plusieurs rangs" when the key may be compromised.
 - Comparison of Pillon's "unknown" nomenclator with the imperial code.
 - Archive requests (Archives nationales, Politisches Archiv des AA) pending.
+
+## Files in this repository
+
+- `code/army_code_aug1870.py` – transcriptions of the numeric and mixed telegrams of AN 400AP/68 (August 1870) and a decoder with the mod-99 key. Needs Bourdeau's public `anchors_inspecteurs.json`.
+- `notes/sk/` – working notes in Slovak (dated snapshots; evidence labels as above). They are research notes, not finished texts; hypotheses are marked [H].
+  - `Sifry_a_kody_1870-71_synteza_2026-11-17.md` – overall synthesis (start here).
+  - `AN_400AP68_cribs_Papiers_Tuileries_2026-11-27.md` – the August 1870 army code, cribs, alignments, dictionary of ~124 entries, imperial-code crib.
+  - `INS_armada_posun_mod99_2026-11-27.md` – the mod-99 refinement of the key.
+  - `Costa_de_Serda_1866_dictionnaire_chiffre_Gallica_2026-11-27.md` – the 1866 proposal for an army code dictionary.
+  - `RZ201_6346_…` to `RZ201_6354_…`, `PAAA_BArch_priebezne_vysledky_2026-11-12.md` – Politisches Archiv des Auswärtigen Amts (RZ 201) and Bundesarchiv: Prussian/AA ciphers, cipher clerks, Wilhelmshöhe interceptions.
+  - `Depesa_Bismarck_Goltz_20jul1866_rakusky_desifrat_vs_original.md` – the Austrian decipherment of a Prussian telegram of 1866 compared with the original.
+- Not included: A. Pillon's private tables (R1/R2/R3) and transcription values, private correspondence, and notes that depend on them.
 
 ## Sources and attribution
 - Transcriptions, codebook reconstructions and the R1/R2 systems: A. Pillon (philatelist and collector of historical enciphered documents) and D. Bourdeau (cyphersolver.com); use and citation follow the terms they have set.

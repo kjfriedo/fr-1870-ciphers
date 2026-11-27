@@ -71,6 +71,9 @@ Evidence labels: **[P]** primary source, **[S]** secondary literature, **[H]** h
   - `Costa_de_Serda_1866_dictionnaire_chiffre_Gallica_2026-11-27.md` – the 1866 proposal for an army code dictionary.
   - `RZ201_6346_…` to `RZ201_6354_…`, `PAAA_BArch_priebezne_vysledky_2026-11-12.md` – Politisches Archiv des Auswärtigen Amts (RZ 201) and Bundesarchiv: Prussian/AA ciphers, cipher clerks, Wilhelmshöhe interceptions.
   - `Depesa_Bismarck_Goltz_20jul1866_rakusky_desifrat_vs_original.md` – the Austrian decipherment of a Prussian telegram of 1866 compared with the original.
+  - `Willisch_Wacker_1896_overenie_podla_skenu.md` and `Davout_1813_nomenklator_zarovnanie.md` – Geh. Hofrat Willisch, head of the AA Chiffrierbüro (in 1870–71 cipher clerk in Bismarck's field chancery), solved Davout's enciphered letters of 1813 by a known-plaintext attack (Wacker, *Historisches Jahrbuch* XVI, 1895, and XVII, 1896). The notes give a verified transcription and a partial reconstruction of the nomenclator (~130 groups).
+  - `Archivne_zdroje_sifry_1870_Chiffrierbuero.md` – archival sources (Bundesarchiv, GStA PK, PA AA) on the Prussian cipher bureau around 1870.
+- `images/HJ_XVII_1896_s65_Willisch.png` – *Historisches Jahrbuch* XVII (1896), p. 65 (public domain scan, Internet Archive `historischesjah17gruoft`), naming Willisch as head of the Chiffrierbüro.
 - Not included: A. Pillon's private tables (R1/R2/R3) and transcription values, private correspondence, and notes that depend on them.
 
 ## Sources and attribution

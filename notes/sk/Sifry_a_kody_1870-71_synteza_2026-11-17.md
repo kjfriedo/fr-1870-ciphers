@@ -1,4 +1,4 @@
-# Šifry a kódy v prusko-francúzskej vojne 1870–71: syntéza dostupných informácií (17. 11. 2026; opravené po overení; doplnené 27. 11. 2026 – časti D a E; bod 22 Costa de Serda)
+# Šifry a kódy v prusko-francúzskej vojne 1870–71: syntéza dostupných informácií (17. 11. 2026; opravené po overení; doplnené 27. 11. 2026 – časti D a E; bod 22 Costa de Serda; 29. 11. 2026 – časť F Gambettova depeša, Penn)
 Stav dôkazov: [P] = primárny prameň/obrázok, ktorý som videl; [S] = sekundárna literatúra; [H] = hypotéza/neoverené; [D] = dobová tlač (len úryvok/OCR).
 
 ## A. Hľadanie depeše Lafollye → Pierret, 30. 11. 1870 (numerický text) v knižničných fondoch
@@ -36,6 +36,7 @@ Stav dôkazov: [P] = primárny prameň/obrázok, ktorý som videl; [S] = sekund�
 - Žiadosť o reprodukcie AN (321Mi/1, C//2942–2943, C//3053, AB/XIX/4235, F/90/11674–11679) – koncept pripravený, odošle používateľ. Žiadosť PA AA o vyššie rozlíšenie RZ 201/6352 fol. 2–5 (koncept v `RZ201_6351_6352_…` §6.5), tiež odošle používateľ.
 - Zvyšné SIV inventáre (širšie dopyty) – beh na pozadí.
 - Overiť „Code chiffré série 69“ (Bibliothèques numériques de la Défense) a ďalšie otvorené texty armádnych depeší z augusta 1870 (Revue d'histoire 1901–1903) pre doplnenie slovníka INS/armády. **27. 11.: dopyt na knižnicu SHD Vincennes odoslaný; čaká sa na odpoveď.**
+- **Gambettova šifrová depeša z 24. 10. 1870 (Penn, Folio 652M G143; F):** zistiť rozsah, datovanie a pôvod mikrofotografie, existenciu digitalizátu; overiť prepis skupín voči skenu; nájsť otvorený text depeše.
 
 ## D. Doplnok 27. 11. 2026 (podrobne v `AN_400AP68_cribs_Papiers_Tuileries_2026-11-27.md`)
 16. [P] **INS používala aj Rýnska armáda už v auguste 1870.** Depeše Bazaina, Mac-Mahona, Faillyho a cisára → Mac-Mahon (AN 400AP/68, dos. 3) majú 4-ciferné skupiny strana + riadok 01–30. Sú to hodnoty INS posunuté o **+6 strán** (14 presných zhôd s Bourdeauovým INS, napr. et 3412→4012, en 3113→3713, organiser 6221→6821, písmená D, E, K, N, R, S, C). Otvorené texty: Procès Bazaine (Rivière 1873), Revue d'histoire 1901–1902. Takmer úplne dešifrované sú 4 depeše. Kľúčom je len dohodnuté stránkovanie. **Spresnenie (27. 11., neskoro večer):** rotácia ide mod 99 (abecedné strany 01–99, strana 00 s koncovkami mimo rotácie). INS 94–99 → armáda 01–06 (+0700). Tým vznikli 4 ďalšie presné zhody (trois 0128, une 0226, vous 0604, y 0615), spolu 18, a vyriešil sa rozpor 0501/9901: 0501 = -ville, votre = 0601 (`INS_armada_posun_mod99_2026-11-27.md`).
@@ -85,3 +86,16 @@ Stav dôkazov: [P] = primárny prameň/obrázok, ktorý som videl; [S] = sekund�
 - **Lúštenie francúzskych šifier Nemcami:** odpočúvanie a zachytávanie doložené [P]; úspešné lúštenie nedoložené [P]. Indikatívne negatívne testy: 17.–18. 8. a 24.–25. 8. 1870 (Moltke), platné pre armádny INS +6. Technicky bol armádny kód ľahko čitateľný (abecedný slovník s posunom strán); skutočné čítanie je len [H] a závisí od nájdenia nemeckých aktov (Brandt, Krause; Gempp RW 5/654).
 - **Belly:** žiadny súvekým dokladom podporený úkon; dve neskoré vrstvy (Trojan 1888, BNN 1914).
 - **Hlavný pokrok:** (1) R1 overený na pellicule z 21. 10. 1870, (2) INS = armádny kód s posunom +6 (August 1870), (3) abecedný spôsob prelomenia 4-ciferného kódu a kriby cisárskeho kódu, (4) vlastné šifrovanie AA (kľúčové čísla, personál, Studemund), (5) Pillonove podmienky publikovania, (6) predvojnový doklad princípu posunu čísel v armádnom slovníku (Costa de Serda 1866, D.22).
+
+## F. Doplnok 29. 11. 2026: Gambettova šifrová depeša z 24. 10. 1870 (Penn, Folio 652M G143) a Mendelsohn
+Stav: predbežné. Dekódovanie tejto depeše tabuľkou R1 sa tu z dôvodu Pillonových podmienok (pozri E.1) nezverejňuje.
+- **Fyzický objekt [P: katalógový záznam Penn Libraries]:**
+  - *Code letter, Oct. 24, 1870*; Gambetta, Léon, 1838–1882; formát Book; jazyk English; „pages ; cm“; poznámka **„Positive microphotograph“**.
+  - Kislak Center for Special Collections, Rare Book Collection, signatúra **Folio 652M G143**, prístupné po dohode v študovni; súčasť Cryptology Collection; OCLC 63625273. Katalóg: https://find.library.upenn.edu/catalog/9925470853503681
+  - **Provenience: Mendelsohn, Charles J. (Charles Jastrow), 1880–1939 (donor).**
+  - Druhý záznam: Google Books „Code Letter, Oct. 24, 1870“ (id rfJ70AEACAAJ), bez popisu [S].
+  - Záznam dokladá pozitívnu mikrofotografiu depeše (zrejme z holubej pošty [H]) a Mendelsohna ako darcu. O jeho prepise ani lúštení nič nehovorí.
+- **Prepis:** PDF s prepisom šifrového textu (6 strán, s. 7 zoznam kotiev) nesie označenie Folio 652M/G143. Podľa informácie od autora poznámok sú prepis skupín a vsuvky otvoreného textu dielom Ch. J. Mendelsohna; záznam Penn to nepotvrdzuje ani nevyvracia.
+- **Mendelsohn [S: Wikipedia, NCpedia]:** Charles Jastrow Mendelsohn (1880–1939), americký kryptoanalytik; MI-8 a Military Intelligence Division (1917–19), viedol tím lúštiaci nemecké diplomatické šifry, autor *Studies in German Diplomatic Codes Employed During the World War*. Priateľstvo s W. F. Friedmanom je podľa autora poznámok; v prečítaných zdrojoch nie je doložené. O práci na roku 1870 sa tieto zdroje nezmieňujú.
+- **Predbežný výsledok [H]:** pri teste s R1 sa dekóduje väčšina skupín do súvislej francúzštiny (téma: voľby, vojenské údaje, výzva na stanovisko vlády), čo je druhý nezávislý test R1 po pellicule z 21. 10. 1870. Prepis je však neoverený voči skenu.
+- **Otvorené otázky:** vzťah R1 („chiffre des préfets“ podľa Pillona) k depeši Gambetta → Favre; pôvod a datovanie mikrofotografie; pôvod nášho PDF s prepisom; publikovaný otvorený text depeše.
